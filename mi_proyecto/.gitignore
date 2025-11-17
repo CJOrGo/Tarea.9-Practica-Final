@@ -1,0 +1,27 @@
+# Entorno Virtual
+/venv/
+/env/
+.env
+
+# Base de datos
+*.sqlite3
+db.sqlite3
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de IDE y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos estáticos recolectados (si se usa collectstatic)
+/static/
+/media/
+
+# Otros
+*.log
